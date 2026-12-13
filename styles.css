@@ -80,8 +80,8 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,5v
 .page h2{font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--rose-deep);margin:2.5rem 0 .5rem}
 .page h3{font-size:1.1rem;font-weight:600;margin:0}
 .prose p{max-width:36em}
-.story{max-width:62rem}
-.story .lede,.story .prose{max-width:42rem}
+.story,.photos{max-width:62rem}
+.story .lede,.story .prose,.photos .lede{max-width:42rem}
 .story-lead{margin:0 0 2.25rem}
 .story-lead img{width:100%;border-radius:4px}
 .gallery{columns:3 15rem;column-gap:1rem;margin-top:2.5rem}
