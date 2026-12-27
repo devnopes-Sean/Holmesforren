@@ -129,3 +129,11 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,5v
   .timeline li{grid-template-columns:1fr;gap:.2rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Photos page */
+.photos{max-width:none}
+.photos .gallery{columns:3 17rem;column-gap:1.5rem;margin-top:1rem}
+.photos figure{margin:0 0 1.9rem;break-inside:avoid}
+.photos .gallery img{margin:0}
+.photos figcaption{padding:.55rem .1rem 0;line-height:1.4}
+.photos time{display:block;font-size:.9rem;color:var(--soft)}
